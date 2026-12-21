@@ -1,0 +1,90 @@
+[
+{
+  "model": "library.book",
+  "pk": 1,
+  "fields": {
+    "title": "Things fall apart",
+    "author": "Chinua Achebe",
+    "available": true
+  }
+},
+{
+  "model": "library.book",
+  "pk": 2,
+  "fields": {
+    "title": "Purple Hibiscus",
+    "author": "Chimamanda Ngozi Adichie",
+    "available": false
+  }
+},
+{
+  "model": "library.book",
+  "pk": 3,
+  "fields": {
+    "title": "Fourth Wing",
+    "author": "Rebecca Yarros",
+    "available": false
+  }
+},
+{
+  "model": "library.book",
+  "pk": 4,
+  "fields": {
+    "title": "Binding 13",
+    "author": "Chloe Walsh",
+    "available": true
+  }
+},
+{
+  "model": "library.book",
+  "pk": 5,
+  "fields": {
+    "title": "Adanna",
+    "author": "Adesewa O'man Nwokedi",
+    "available": false
+  }
+},
+{
+  "model": "library.member",
+  "pk": 1,
+  "fields": {
+    "name": "Ada Obi",
+    "email": "ada@example.com"
+  }
+},
+{
+  "model": "library.member",
+  "pk": 2,
+  "fields": {
+    "name": "Lucy Joshua",
+    "email": "Lucy@example.com"
+  }
+},
+{
+  "model": "library.loan",
+  "pk": 1,
+  "fields": {
+    "member": 1,
+    "book": 5,
+    "borrowed_at": "2026-12-20T15:11:03.288Z"
+  }
+},
+{
+  "model": "library.loan",
+  "pk": 2,
+  "fields": {
+    "member": 1,
+    "book": 3,
+    "borrowed_at": "2026-12-20T15:46:05.210Z"
+  }
+},
+{
+  "model": "library.loan",
+  "pk": 3,
+  "fields": {
+    "member": 1,
+    "book": 2,
+    "borrowed_at": "2026-12-21T21:01:47.574Z"
+  }
+}
+]
